@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "0.1.1",
+  "SemVersion": "0.1.1",
+  "GameVersion": ">=588266",
+  "FriendlyName": "Power Grid Overhaul",
+  "Description": "Prefer moving a small detached branch when rebuilding a large power circuit. Windows single-player preview.",
+  "Category": "Modding",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Installed": false,
+  "Plugins": [{"Name":"SML","Enabled":true,"SemVersion":">=3.12.1"}],
+  "Modules": [{"Name":"PowerGridOverhaul","Type":"Runtime","LoadingPhase":"PostDefault"}, {"Name":"PowerGridOverhaulRuntime","Type":"Runtime","LoadingPhase":"None"}]
+}
+
